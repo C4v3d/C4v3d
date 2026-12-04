@@ -12,6 +12,6 @@ $ contact --all
 in/theoimmi
 ```
 
-<a href="https://jane.dev">
+<a>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=600&color=148526&center=false&vCenter=true&width=435&lines=currently%20learning%20x86-64%20Assembly;" alt="status" />
 </a>
